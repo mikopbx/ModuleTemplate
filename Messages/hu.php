@@ -17,9 +17,9 @@ return [
  * You should have received a copy of the GNU General Public License along with this program.
  * If not, see <https://www.gnu.org/licenses/>.
  */
-    'repModuleTemplate' => 'Modulsablon – %repesent%',
-    'mo_ModuleModuleTemplate' => 'Modul sablon',
+    'repModuleTemplate' => 'Modulsablon – %represent%',
     'BreadcrumbModuleTemplate' => 'Sablon modul',
+    'mo_ModuleTemplate'        => 'Sablon modul',
     'SubHeaderModuleTemplate' => 'Példa saját modulok létrehozására',
     'module_template_AddNewRecord' => 'Hozzáadás',
     'module_template_TextFieldLabel' => 'Példa szövegmezőre',

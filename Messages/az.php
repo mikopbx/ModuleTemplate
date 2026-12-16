@@ -17,9 +17,9 @@ return [
  * You should have received a copy of the GNU General Public License along with this program.
  * If not, see <https://www.gnu.org/licenses/>.
  */
-    'repModuleTemplate' => 'Modul şablonu - %repesent%',
-    'mo_ModuleModuleTemplate' => 'Modul şablonu',
+    'repModuleTemplate' => 'Modul şablonu - %represent%',
     'BreadcrumbModuleTemplate' => 'Şablon modulu',
+    'mo_ModuleTemplate'        => 'Şablon modulu',
     'SubHeaderModuleTemplate' => 'Öz modullarınızı yaratmaq üçün nümunə',
     'module_template_AddNewRecord' => 'əlavə et',
     'module_template_TextFieldLabel' => 'Mətn sahəsinin nümunəsi',

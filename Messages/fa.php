@@ -18,8 +18,8 @@ return [
  * If not, see <https://www.gnu.org/licenses/>.
  */
     'repModuleTemplate' => '',
-    'mo_ModuleModuleTemplate' => '',
     'BreadcrumbModuleTemplate' => '',
+    'mo_ModuleTemplate'        => '',
     'SubHeaderModuleTemplate' => '',
     'module_template_AddNewRecord' => '',
     'module_template_TextFieldLabel' => '',

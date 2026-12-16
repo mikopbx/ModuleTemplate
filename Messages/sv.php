@@ -17,9 +17,9 @@ return [
  * You should have received a copy of the GNU General Public License along with this program.
  * If not, see <https://www.gnu.org/licenses/>.
  */
-    'repModuleTemplate' => 'Modulmall – %repesent%',
-    'mo_ModuleModuleTemplate' => 'Modulmall',
+    'repModuleTemplate' => 'Modulmall – %represent%',
     'BreadcrumbModuleTemplate' => 'Mallmodul',
+    'mo_ModuleTemplate'        => 'Mallmodul',
     'SubHeaderModuleTemplate' => 'Exempel för att skapa egna moduler',
     'module_template_AddNewRecord' => 'Lägg till',
     'module_template_TextFieldLabel' => 'Exempel på textfält',

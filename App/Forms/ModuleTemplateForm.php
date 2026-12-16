@@ -32,6 +32,8 @@ class ModuleTemplateForm extends BaseForm
 {
     public function initialize($entity = null, $options = null): void
     {
+        // Fires the ON_BEFORE_FORM_INITIALIZE hook for other modules
+        parent::initialize($entity, $options);
 
         // id
         $this->add(new Hidden('id', ['value' => $entity->id]));

@@ -17,9 +17,9 @@ return [
  * You should have received a copy of the GNU General Public License along with this program.
  * If not, see <https://www.gnu.org/licenses/>.
  */
-    'repModuleTemplate' => 'მოდულის შაბლონი - %repesent%',
-    'mo_ModuleModuleTemplate' => 'მოდულის შაბლონი',
+    'repModuleTemplate' => 'მოდულის შაბლონი - %represent%',
     'BreadcrumbModuleTemplate' => 'შაბლონის მოდული',
+    'mo_ModuleTemplate'        => 'შაბლონის მოდული',
     'SubHeaderModuleTemplate' => 'მაგალითი საკუთარი მოდულების შესაქმნელად',
     'module_template_AddNewRecord' => 'დამატება',
     'module_template_TextFieldLabel' => 'ტექსტური ველის მაგალითი',

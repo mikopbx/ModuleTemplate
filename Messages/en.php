@@ -17,9 +17,9 @@ return [
  * You should have received a copy of the GNU General Public License along with this program.
  * If not, see <https://www.gnu.org/licenses/>.
  */
-    'repModuleTemplate' => 'Module amoCRM - %repesent%',
-    'mo_ModuleModuleTemplate' => 'Module template',
+    'repModuleTemplate' => 'Template module - %represent%',
     'BreadcrumbModuleTemplate' => 'Template module',
+    'mo_ModuleTemplate' => 'Template module',
     'SubHeaderModuleTemplate' => 'Example for creating your own modules',
     'module_template_AddNewRecord' => 'Add new',
     'module_template_TextFieldLabel' => 'Text field example',

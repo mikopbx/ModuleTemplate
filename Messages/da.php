@@ -17,9 +17,9 @@ return [
  * You should have received a copy of the GNU General Public License along with this program.
  * If not, see <https://www.gnu.org/licenses/>.
  */
-    'repModuleTemplate' => 'Modulskabelon - %repesent%',
-    'mo_ModuleModuleTemplate' => 'Modul skabelon',
+    'repModuleTemplate' => 'Modulskabelon - %represent%',
     'BreadcrumbModuleTemplate' => 'Skabelon modul',
+    'mo_ModuleTemplate'        => 'Skabelon modul',
     'SubHeaderModuleTemplate' => 'Eksempel på oprettelse af dine egne moduler',
     'module_template_AddNewRecord' => 'Tilføje',
     'module_template_TextFieldLabel' => 'Eksempel på tekstfelt',
