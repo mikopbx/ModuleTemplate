@@ -19,6 +19,7 @@ return [
  */
     'repModuleTemplate' => 'Модуль шаблону - %represent%',
     'BreadcrumbModuleTemplate' => 'Шаблонний модуль',
+    'mo_ModuleTemplate'        => 'Шаблонний модуль',
     'SubHeaderModuleTemplate' => 'Приклад створення власних модулів',
     'module_template_AddNewRecord' => 'Додати',
     'module_template_TextFieldLabel' => 'Приклад текстового поля',

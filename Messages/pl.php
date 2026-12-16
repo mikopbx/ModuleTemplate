@@ -19,6 +19,7 @@ return [
  */
     'repModuleTemplate' => 'Szablon modułu - %represent%',
     'BreadcrumbModuleTemplate' => 'Moduł szablonowy',
+    'mo_ModuleTemplate'        => 'Moduł szablonowy',
     'SubHeaderModuleTemplate' => 'Przykład tworzenia własnych modułów',
     'module_template_AddNewRecord' => 'Dodać',
     'module_template_TextFieldLabel' => 'Przykład pola tekstowego',

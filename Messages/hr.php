@@ -19,6 +19,7 @@ return [
  */
     'repModuleTemplate' => 'Predložak modula - %represent%',
     'BreadcrumbModuleTemplate' => 'Modul predloška',
+    'mo_ModuleTemplate'        => 'Modul predloška',
     'SubHeaderModuleTemplate' => 'Primjer za izradu vlastitih modula',
     'module_template_AddNewRecord' => 'Dodati',
     'module_template_TextFieldLabel' => 'Primjer tekstualnog polja',

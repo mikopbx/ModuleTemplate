@@ -19,6 +19,7 @@ return [
  */
     'repModuleTemplate' => 'მოდულის შაბლონი - %represent%',
     'BreadcrumbModuleTemplate' => 'შაბლონის მოდული',
+    'mo_ModuleTemplate'        => 'შაბლონის მოდული',
     'SubHeaderModuleTemplate' => 'მაგალითი საკუთარი მოდულების შესაქმნელად',
     'module_template_AddNewRecord' => 'დამატება',
     'module_template_TextFieldLabel' => 'ტექსტური ველის მაგალითი',

@@ -19,6 +19,7 @@ return [
  */
     'repModuleTemplate' => 'Modül şablonu - %represent%',
     'BreadcrumbModuleTemplate' => 'Şablon modülü',
+    'mo_ModuleTemplate'        => 'Şablon modülü',
     'SubHeaderModuleTemplate' => 'Kendi modüllerinizi oluşturma örneği',
     'module_template_AddNewRecord' => 'Eklemek',
     'module_template_TextFieldLabel' => 'Metin alanı örneği',

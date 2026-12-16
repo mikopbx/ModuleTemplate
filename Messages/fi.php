@@ -19,6 +19,7 @@ return [
  */
     'repModuleTemplate' => 'Moduulimalli - %represent%',
     'BreadcrumbModuleTemplate' => 'Mallimoduuli',
+    'mo_ModuleTemplate'        => 'Mallimoduuli',
     'SubHeaderModuleTemplate' => 'Esimerkki omien moduulien luomisesta',
     'module_template_AddNewRecord' => 'Lisätä',
     'module_template_TextFieldLabel' => 'Esimerkki tekstikentästä',

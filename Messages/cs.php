@@ -19,6 +19,7 @@ return [
  */
     'repModuleTemplate' => 'Šablona modulu – %represent%',
     'BreadcrumbModuleTemplate' => 'Modul šablony',
+    'mo_ModuleTemplate'        => 'Modul šablony',
     'SubHeaderModuleTemplate' => 'Příklad pro vytvoření vlastních modulů',
     'module_template_AddNewRecord' => 'Přidat',
     'module_template_TextFieldLabel' => 'Příklad textového pole',

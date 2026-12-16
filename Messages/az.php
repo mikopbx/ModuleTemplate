@@ -19,6 +19,7 @@ return [
  */
     'repModuleTemplate' => 'Modul şablonu - %represent%',
     'BreadcrumbModuleTemplate' => 'Şablon modulu',
+    'mo_ModuleTemplate'        => 'Şablon modulu',
     'SubHeaderModuleTemplate' => 'Öz modullarınızı yaratmaq üçün nümunə',
     'module_template_AddNewRecord' => 'əlavə et',
     'module_template_TextFieldLabel' => 'Mətn sahəsinin nümunəsi',

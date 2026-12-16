@@ -19,6 +19,7 @@ return [
  */
     'repModuleTemplate' => 'เทมเพลตโมดูล - %represent%',
     'BreadcrumbModuleTemplate' => 'โมดูลเทมเพลต',
+    'mo_ModuleTemplate'        => 'โมดูลเทมเพลต',
     'SubHeaderModuleTemplate' => 'ตัวอย่างการสร้างโมดูลของคุณเอง',
     'module_template_AddNewRecord' => 'เพิ่ม',
     'module_template_TextFieldLabel' => 'ตัวอย่างช่องข้อความ',

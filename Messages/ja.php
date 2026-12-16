@@ -19,6 +19,7 @@ return [
  */
     'repModuleTemplate' => 'モジュールテンプレート - %represent%',
     'BreadcrumbModuleTemplate' => 'テンプレートモジュール',
+    'mo_ModuleTemplate'        => 'テンプレートモジュール',
     'SubHeaderModuleTemplate' => '独自のモジュールを作成する例',
     'module_template_AddNewRecord' => '新しく追加',
     'module_template_TextFieldLabel' => 'テキストフィールドの例',

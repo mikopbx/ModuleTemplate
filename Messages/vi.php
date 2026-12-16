@@ -19,6 +19,7 @@ return [
  */
     'repModuleTemplate' => 'Mô-đun mẫu - %represent%',
     'BreadcrumbModuleTemplate' => 'Mô-đun mẫu',
+    'mo_ModuleTemplate'        => 'Mô-đun mẫu',
     'SubHeaderModuleTemplate' => 'Ví dụ để tạo mô-đun của riêng bạn',
     'module_template_AddNewRecord' => 'Thêm vào',
     'module_template_TextFieldLabel' => 'Ví dụ về trường văn bản',

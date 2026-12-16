@@ -19,6 +19,7 @@ return [
  */
     'repModuleTemplate' => 'Modulsablon – %represent%',
     'BreadcrumbModuleTemplate' => 'Sablon modul',
+    'mo_ModuleTemplate'        => 'Sablon modul',
     'SubHeaderModuleTemplate' => 'Példa saját modulok létrehozására',
     'module_template_AddNewRecord' => 'Hozzáadás',
     'module_template_TextFieldLabel' => 'Példa szövegmezőre',

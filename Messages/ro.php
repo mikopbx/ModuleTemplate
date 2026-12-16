@@ -19,6 +19,7 @@ return [
  */
     'repModuleTemplate' => 'Șablon de modul - %represent%',
     'BreadcrumbModuleTemplate' => 'Modul șablon',
+    'mo_ModuleTemplate'        => 'Modul șablon',
     'SubHeaderModuleTemplate' => 'Exemplu pentru crearea propriilor module',
     'module_template_AddNewRecord' => 'Adăuga',
     'module_template_TextFieldLabel' => 'Exemplu de câmp text',

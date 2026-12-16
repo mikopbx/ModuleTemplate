@@ -19,6 +19,7 @@ return [
  */
     'repModuleTemplate' => 'Modulvorlage – %represent%',
     'BreadcrumbModuleTemplate' => 'Vorlagenmodul',
+    'mo_ModuleTemplate'        => 'Vorlagenmodul',
     'SubHeaderModuleTemplate' => 'Beispiel für die Erstellung eigener Module',
     'module_template_AddNewRecord' => 'Hinzufügen',
     'module_template_TextFieldLabel' => 'Beispiel für ein Textfeld',

@@ -19,6 +19,7 @@ return [
  */
     'repModuleTemplate' => 'Πρότυπο μονάδας - %represent%',
     'BreadcrumbModuleTemplate' => 'Μονάδα προτύπου',
+    'mo_ModuleTemplate'        => 'Μονάδα προτύπου',
     'SubHeaderModuleTemplate' => 'Παράδειγμα για τη δημιουργία των δικών σας λειτουργικών μονάδων',
     'module_template_AddNewRecord' => 'Προσθήκη',
     'module_template_TextFieldLabel' => 'Παράδειγμα πεδίου κειμένου',

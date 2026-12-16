@@ -19,6 +19,7 @@ return [
  */
     'repModuleTemplate' => 'Plantilla de módulo - %represent%',
     'BreadcrumbModuleTemplate' => 'Módulo de plantilla',
+    'mo_ModuleTemplate'        => 'Módulo de plantilla',
     'SubHeaderModuleTemplate' => 'Ejemplo para crear tus propios módulos',
     'module_template_AddNewRecord' => 'Agregar',
     'module_template_TextFieldLabel' => 'Ejemplo de campo de texto',

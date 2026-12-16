@@ -19,6 +19,7 @@ return [
  */
     'repModuleTemplate' => '',
     'BreadcrumbModuleTemplate' => '',
+    'mo_ModuleTemplate'        => '',
     'SubHeaderModuleTemplate' => '',
     'module_template_AddNewRecord' => '',
     'module_template_TextFieldLabel' => '',

@@ -19,6 +19,7 @@ return [
  */
     'repModuleTemplate' => 'Modulmall – %represent%',
     'BreadcrumbModuleTemplate' => 'Mallmodul',
+    'mo_ModuleTemplate'        => 'Mallmodul',
     'SubHeaderModuleTemplate' => 'Exempel för att skapa egna moduler',
     'module_template_AddNewRecord' => 'Lägg till',
     'module_template_TextFieldLabel' => 'Exempel på textfält',
