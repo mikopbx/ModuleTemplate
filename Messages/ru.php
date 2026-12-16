@@ -18,8 +18,7 @@
  */
 
 return [
-	'repModuleTemplate'         => 'Модуль шаблон - %repesent%',
-	'mo_ModuleModuleTemplate'   => 'Модуль шаблон',
+	'repModuleTemplate'         => 'Модуль шаблон - %represent%',
     'BreadcrumbModuleTemplate'  => 'Шаблонный модуль',
     'SubHeaderModuleTemplate'   => 'Пример для создания собственных модулей',
     'module_template_AddNewRecord'  => 'Добавить',

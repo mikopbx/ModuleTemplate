@@ -17,8 +17,7 @@ return [
  * You should have received a copy of the GNU General Public License along with this program.
  * If not, see <https://www.gnu.org/licenses/>.
  */
-    'repModuleTemplate' => 'モジュールテンプレート - %repesent%',
-    'mo_ModuleModuleTemplate' => 'モジュールテンプレート',
+    'repModuleTemplate' => 'モジュールテンプレート - %represent%',
     'BreadcrumbModuleTemplate' => 'テンプレートモジュール',
     'SubHeaderModuleTemplate' => '独自のモジュールを作成する例',
     'module_template_AddNewRecord' => '新しく追加',

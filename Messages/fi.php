@@ -17,8 +17,7 @@ return [
  * You should have received a copy of the GNU General Public License along with this program.
  * If not, see <https://www.gnu.org/licenses/>.
  */
-    'repModuleTemplate' => 'Moduulimalli - %repesent%',
-    'mo_ModuleModuleTemplate' => 'Moduulin malli',
+    'repModuleTemplate' => 'Moduulimalli - %represent%',
     'BreadcrumbModuleTemplate' => 'Mallimoduuli',
     'SubHeaderModuleTemplate' => 'Esimerkki omien moduulien luomisesta',
     'module_template_AddNewRecord' => 'Lisätä',

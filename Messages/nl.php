@@ -17,8 +17,7 @@ return [
  * You should have received a copy of the GNU General Public License along with this program.
  * If not, see <https://www.gnu.org/licenses/>.
  */
-    'repModuleTemplate' => 'Modulesjabloon - %repesent%',
-    'mo_ModuleModuleTemplate' => 'Modulesjabloon',
+    'repModuleTemplate' => 'Modulesjabloon - %represent%',
     'BreadcrumbModuleTemplate' => 'Sjabloonmodule',
     'SubHeaderModuleTemplate' => 'Voorbeeld voor het maken van uw eigen modules',
     'module_template_AddNewRecord' => 'Toevoegen',

@@ -17,8 +17,7 @@ return [
  * You should have received a copy of the GNU General Public License along with this program.
  * If not, see <https://www.gnu.org/licenses/>.
  */
-    'repModuleTemplate' => 'Șablon de modul - %repesent%',
-    'mo_ModuleModuleTemplate' => 'Șablon de modul',
+    'repModuleTemplate' => 'Șablon de modul - %represent%',
     'BreadcrumbModuleTemplate' => 'Modul șablon',
     'SubHeaderModuleTemplate' => 'Exemplu pentru crearea propriilor module',
     'module_template_AddNewRecord' => 'Adăuga',

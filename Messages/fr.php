@@ -17,8 +17,7 @@ return [
  * You should have received a copy of the GNU General Public License along with this program.
  * If not, see <https://www.gnu.org/licenses/>.
  */
-    'repModuleTemplate' => 'Modèle de module - %repesent%',
-    'mo_ModuleModuleTemplate' => 'Modèle de module',
+    'repModuleTemplate' => 'Modèle de module - %represent%',
     'BreadcrumbModuleTemplate' => 'Module modèle',
     'SubHeaderModuleTemplate' => 'Exemple pour créer vos propres modules',
     'module_template_AddNewRecord' => 'Ajouter',

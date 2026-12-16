@@ -17,8 +17,7 @@ return [
  * You should have received a copy of the GNU General Public License along with this program.
  * If not, see <https://www.gnu.org/licenses/>.
  */
-    'repModuleTemplate' => 'เทมเพลตโมดูล - % ซ้ำ%',
-    'mo_ModuleModuleTemplate' => 'เทมเพลตโมดูล',
+    'repModuleTemplate' => 'เทมเพลตโมดูล - %represent%',
     'BreadcrumbModuleTemplate' => 'โมดูลเทมเพลต',
     'SubHeaderModuleTemplate' => 'ตัวอย่างการสร้างโมดูลของคุณเอง',
     'module_template_AddNewRecord' => 'เพิ่ม',

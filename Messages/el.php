@@ -17,8 +17,7 @@ return [
  * You should have received a copy of the GNU General Public License along with this program.
  * If not, see <https://www.gnu.org/licenses/>.
  */
-    'repModuleTemplate' => 'Πρότυπο μονάδας - %repesent%',
-    'mo_ModuleModuleTemplate' => 'Πρότυπο ενότητας',
+    'repModuleTemplate' => 'Πρότυπο μονάδας - %represent%',
     'BreadcrumbModuleTemplate' => 'Μονάδα προτύπου',
     'SubHeaderModuleTemplate' => 'Παράδειγμα για τη δημιουργία των δικών σας λειτουργικών μονάδων',
     'module_template_AddNewRecord' => 'Προσθήκη',

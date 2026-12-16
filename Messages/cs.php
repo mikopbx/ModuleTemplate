@@ -17,8 +17,7 @@ return [
  * You should have received a copy of the GNU General Public License along with this program.
  * If not, see <https://www.gnu.org/licenses/>.
  */
-    'repModuleTemplate' => 'Šablona modulu – %repesent%',
-    'mo_ModuleModuleTemplate' => 'Šablona modulu',
+    'repModuleTemplate' => 'Šablona modulu – %represent%',
     'BreadcrumbModuleTemplate' => 'Modul šablony',
     'SubHeaderModuleTemplate' => 'Příklad pro vytvoření vlastních modulů',
     'module_template_AddNewRecord' => 'Přidat',
